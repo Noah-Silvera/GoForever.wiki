@@ -1,0 +1,1 @@
+This page outlines the coding conventions file name / directory structure standards that will be used through in development
