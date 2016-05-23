@@ -1,0 +1,1 @@
+This page outlines the overall layout for the application and how it works
