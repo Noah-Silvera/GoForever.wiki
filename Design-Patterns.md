@@ -1,0 +1,1 @@
+This page outlines the design patterns we will be using for both the front and backend
