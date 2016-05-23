@@ -1,0 +1,1 @@
+This contains the rules we are following for documentation and tools that make it easier
