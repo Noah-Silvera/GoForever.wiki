@@ -1,0 +1,1 @@
+This page outlines the patterns for git usage we will be following in development
